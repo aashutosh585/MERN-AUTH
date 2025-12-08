@@ -67,20 +67,17 @@ Create a `.env` file in the `backend` directory with the following variables:
 ```env
 PORT=8000
 MONGO_URI=your_mongodb_connection_string
-ACCESS_TOKEN_SECRET=your_jwt_secret_key
-REFRESH_TOKEN_SECRET=your_refresh_token_secret
+SECRET_KEY="NOPE"
 
 # Google OAuth
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
-GOOGLE_CALLBACK_URL=http://localhost:8000/auth/google/callback
 
 # Nodemailer (Email)
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
 EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_app_password
 ```
+CLIENT_URL=http://localhost:5173
 
 Start the backend server:
 ```bash
